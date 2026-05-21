@@ -20,26 +20,26 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Anurag Sharma",
+  title: "Hi all, I'm Anurag",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
+    "I am a Software & Product Engineer with 4+ years of experience building scalable digital products. From developing real-time React Native applications with offline-first architectures in JavaScript, to engineering high-throughput backend services and analytics pipelines using Python, Node.js, and Django."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/14_lIBXmvQVOE59h9oWkAFe_mpo1sDG9W/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  // github: "https://github.com/saadpasta",
+  linkedin: "https://www.linkedin.com/in/anurag-sharma-1ab634187/",
+  gmail: "anurag200047@gmail.com",
+  // gitlab: "https://gitlab.com/saadpasta",
+  // facebook: "https://www.facebook.com/saad.pasta7",
+  // medium: "https://medium.com/@saadpasta",
+  // stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -56,7 +56,7 @@ const skillsSection = {
     ),
     emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
     emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
+      "⚡ Integration of third party services such as Firebase/ AWS / Payment Gateway / Push Notifications."
     )
   ],
 
@@ -72,10 +72,10 @@ https://fontawesome.com/icons?d=gallery */
       skillName: "css3",
       fontAwesomeClassname: "fab fa-css3-alt"
     },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
+    // {
+    //   skillName: "sass",
+    //   fontAwesomeClassname: "fab fa-sass"
+    // },
     {
       skillName: "JavaScript",
       fontAwesomeClassname: "fab fa-js"
@@ -100,10 +100,10 @@ https://fontawesome.com/icons?d=gallery */
       skillName: "sql-database",
       fontAwesomeClassname: "fas fa-database"
     },
-    {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
+    // {
+    //   skillName: "aws",
+    //   fontAwesomeClassname: "fab fa-aws"
+    // },
     {
       skillName: "firebase",
       fontAwesomeClassname: "fas fa-fire"
@@ -111,11 +111,11 @@ https://fontawesome.com/icons?d=gallery */
     {
       skillName: "python",
       fontAwesomeClassname: "fab fa-python"
-    },
-    {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
     }
+    // {
+    //   skillName: "docker",
+    //   fontAwesomeClassname: "fab fa-docker"
+    // }
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -126,24 +126,24 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      ]
-    },
-    {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
+      schoolName: "Dr. APJ Abdul Kalam Technical University",
+      logo: require("./assets/images/images.png"),
+      subHeader: "B.Tech in Computer Science",
+      duration: "2018 - 2022 -   80%",
+      desc: "Participated in SMART INDIA HACKATHON."
+      // descBullets: [
+      //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+      // ]
     }
+    // {
+    //   schoolName: "Stanford University",
+    //   logo: require("./assets/images/stanfordLogo.png"),
+    //   subHeader: "Bachelor of Science in Computer Science",
+    //   duration: "September 2013 - April 2017",
+    //   desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
+    //   descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
+    // }
   ]
 };
 
@@ -157,12 +157,20 @@ const techStack = {
       progressPercentage: "90%" //Insert relative proficiency in percentage
     },
     {
+      Stack: "Product", //Insert stack or technology you have experience in
+      progressPercentage: "80%" //Insert relative proficiency in percentage
+    },
+    {
       Stack: "Backend",
-      progressPercentage: "70%"
+      progressPercentage: "50%"
     },
     {
       Stack: "Programming",
       progressPercentage: "60%"
+    },
+    {
+      Stack: "Deployment CI/CD",
+      progressPercentage: "50%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -175,28 +183,34 @@ const workExperiences = {
   experience: [
     {
       role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      ]
+      company: "Doxper: A meddo health brand",
+      companylogo: require("./assets/images/doxper.png"),
+      date: "Feb 2025 – Present",
+      desc: "AI-powered Doctor Application that digitizes prescriptions instantly, bridging complex AI processing with intuitive clinical UI."
+      // descBullets: [
+      //   "smart digital pens, optimizing handwriting capture workflows and data syncing to ensure zero-latency EMR generation."
+      // ]
+    },
+    {
+      role: "Software Engineer L1",
+      company: "RNF Technologies",
+      companylogo: require("./assets/images/rnf.jpeg"),
+      date: "Aug 2024 – Feb 2025",
+      desc: "Multiple production-grade cross-platform mobile applications, aligning engineering sprints with product and UI/UX design roadmaps."
     },
     {
       role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      company: "Eleve Media Private Limited",
+      companylogo: require("./assets/images/eleve.png"),
+      date: "May 2023 – August 2024",
+      desc: "Highly scalable SaaS platform for influencer marketing CreatorTag in React Native, utilizing Next.js with dynamic Server-Side Rendering (SSR) to boost SEO and performance."
     },
     {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Associate Software Engineer",
+      company: "Vinove Software & Services,",
+      companylogo: require("./assets/images/viino.png"),
+      date: "Jan 2022 – Jan 2023",
+      desc: "Translating wireframes into functional code and ensuring seamless integration with complex backend REST APIs.."
     }
   ]
 };
@@ -212,32 +226,95 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
+  title: "Key Projects",
   subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/doxper.png"),
+      projectName: "Doxper 2.0",
+      projectDesc:
+        "AI-powered EMR digitization enabling instant prescription capturing via real-time Bluetooth smart pen integration.",
+      // footerLink: [
+      //   {
+      //     name: "Visit Website",
+      //     url: "https://doxper.com"
+      //   },
+      //   {
+      //     name: "Play Store",
+      //     url: "https://play.google.com/store/apps/details?id=..."
+      //   },
+      //   {
+      //     name: "App Store",
+      //     url: "https://apps.apple.com/app/..."
+      //   }
+      // ]
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
-        }
-        //  you can add extra buttons here.
+          name: "Watch Demo Video",
+          url: "https://drive.google.com/drive/folders/1gcpdpZxMlMYN6kuYAC8vRjsWc7j1S8s8?usp=sharing"
+        }, // Best alternative
+        {name: "In Progress (Active Dev)", url: ""} // Renders a clean status badge with no click event needed
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/creatortag.png"),
+      projectName: "CreatorTag",
+      projectDesc:
+        "Scalable influencer marketing engine featuring advanced analytics dashboards and automated Instagram DM workflows.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "http://nextu.se/"
+          url: "https://creatortag.com"
+        },
+        {
+          name: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=com.creatortag.app&hl=en"
+        },
+        {
+          name: "App Store",
+          url: "https://apps.apple.com/in/app/creatortag/id6447237628"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/better.png"),
+      projectName: "Better Dating",
+      projectDesc:
+        "A high-engagement, subscription-based ecosystem built around psychological behavioral pairing and real-time messaging.",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://yourproject.com"
+        },
+        {
+          name: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=com.bdating&hl=en_IN"
+        },
+        {
+          name: "App Store",
+          url: "https://apps.apple.com/in/app/better-dating-match-date/id6503442831"
         }
       ]
     }
+    // {
+    //   image: require("./assets/images/nextuLogo.webp"),
+    //   projectName: "Nextu",
+    //   projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+    //   footerLink: [
+    //     {
+    //       name: "Visit Website",
+    //       url: "https://yourproject.com"
+    //     },
+    //     {
+    //       name: "Play Store",
+    //       url: "https://play.google.com/store/apps/details?id=..."
+    //     },
+    //     {
+    //       name: "App Store",
+    //       url: "https://apps.apple.com/app/..."
+    //     }
+    //   ]
+    // }
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -356,7 +433,7 @@ const podcastSection = {
   podcast: [
     "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Resume Section
@@ -372,15 +449,15 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+  number: "+91-9899742266",
+  email_address: "anurag200047@gmail.com"
 };
 
 // Twitter Section
 
 const twitterDetails = {
   userName: "twitter", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  display: false // Set true to display this section, defaults to false
 };
 
 const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer

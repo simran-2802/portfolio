@@ -16,6 +16,7 @@
   color: $cardSubtitle;
   font-size: 17px;
   line-height: 1.5rem;
+  margin-bottom: 12px;
 }
 .project-card {
   display: flex;
@@ -24,24 +25,24 @@
   padding: 1.5rem;
   border-radius: 10px;
   border: 1px solid $lightBorder1;
-  justify-content: center;
+  justify-content: space-between; // Ensures clean distribution down to the buttons
 }
 .project-card-light {
   box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
-  -webkit-transition: all 0.3s ease;
-  -o-transition: all 0.3s ease;
   transition: all 0.3s ease;
 }
 
 .project-card-dark {
   box-shadow: 0px 10px 30px -15px $darkBoxShadow;
-  -webkit-transition: all 0.3s ease;
-  -o-transition: all 0.3s ease;
   transition: all 0.25s ease;
 }
 
 .project-detail {
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
 }
 .project-card-light:hover {
   box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
@@ -51,7 +52,7 @@
 }
 .project-image {
   position: relative;
-  height: 250px;
+  height: 200px;
   overflow: hidden;
   display: flex;
   justify-content: center;
@@ -64,22 +65,180 @@
   gap: 1rem 1rem;
 }
 
-.project-card-footer span.project-tag {
-  background: $buttonColor;
-  color: $lightBackground3;
-  vertical-align: middle;
-  align-items: center;
-  border-radius: 4px;
-  display: inline-flex;
-  font-size: 0.75rem;
-  height: 2em;
-  justify-content: center;
-  white-space: nowrap;
-  line-height: 1.5;
-  margin: 0 0.5rem 0.5rem 0;
-  padding: 0 0.75em;
-  cursor: pointer;
-  transition: 0.2s ease-in;
+/* Redesigned Structural Button UI Layout System */
+.project-card-footer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto; // Locks buttons seamlessly to the bottom boundary of the card
+  width: 100%;
+
+  .project-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px; // Standard cross-browser uniform height profile
+    box-sizing: border-box;
+    transition: all 0.2s ease-in-out;
+  }
+
+  // Row 1 Container (Standard text action buttons)
+  .project-row-primary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+
+    .web-tag {
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 6px;
+      background-color: #f1f5f9;
+      color: #334155;
+      border: 1px solid #e2e8f0;
+      flex: 1; // Equalls space distribution if website and video links coexist
+      min-width: 120px;
+
+      &:hover {
+        background-color: #e2e8f0;
+        transform: translateY(-1px);
+      }
+
+      &.dark-mode {
+        background-color: #334155;
+        color: #f8fafc;
+        border: 1px solid #475569;
+
+        &:hover {
+          background-color: #475569;
+        }
+      }
+    }
+  }
+
+  // Row 2 Container (App store links or In-Progress markers)
+  .project-row-secondary {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+
+    // Official Application Distribution Badges
+    .store-badge-btn {
+      cursor: pointer;
+      background-color: #000000;
+      color: #ffffff;
+      padding: 0 10px;
+      border-radius: 6px;
+      border: 1px solid #1e293b;
+      flex: 1;
+      min-width: 0;
+
+      &:hover {
+        background-color: #1e293b;
+        border-color: #334155;
+        transform: translateY(-1px);
+      }
+
+      &.dark-mode {
+        background-color: #0b0f19;
+        border: 1px solid #1e293b;
+
+        &:hover {
+          background-color: #1e293b;
+          border-color: #2563eb;
+        }
+      }
+
+      .store-badge-content {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        text-align: left;
+        width: 100%;
+
+        .store-badge-svg {
+          width: 18px;
+          height: 18px;
+          fill: #ffffff;
+          flex-shrink: 0;
+        }
+
+        .badge-text-container {
+          display: flex;
+          flex-direction: column;
+          line-height: 1.1;
+
+          .badge-top-text {
+            font-size: 7px;
+            text-transform: uppercase;
+            letter-spacing: 0.2px;
+            color: #cbd5e1;
+            font-weight: 500;
+          }
+
+          .badge-main-text {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+              sans-serif;
+          }
+        }
+      }
+    }
+
+    // Refined Non-colliding Ongoing Status Badge
+    .dev-status-tag {
+      background-color: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+      color: #64748b;
+      font-size: 12.5px;
+      font-weight: 600;
+      flex: 1;
+      width: 100%;
+      pointer-events: none;
+
+      &.dark-mode {
+        background-color: #1e293b;
+        border: 1px dashed #475569;
+        color: #94a3b8;
+      }
+
+      .development-badge-content {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        justify-content: center;
+
+        .pulse-indicator {
+          width: 7px;
+          height: 7px;
+          background-color: #eab308;
+          border-radius: 50%;
+          box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.4);
+          animation: pulse 2s infinite;
+        }
+      }
+    }
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 5px rgba(234, 179, 8, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(234, 179, 8, 0);
+  }
 }
 
 @media (max-width: 768px) {
