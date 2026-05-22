@@ -6,22 +6,25 @@
   color: $textColorDark;
   font-weight: 700;
   width: max-content;
-  padding: 13px 22px;
-  margin-right: 50px;
+  padding: 13px 24px;
+  margin-right: 1.25rem;
   text-transform: uppercase;
-  border-radius: 6px;
+  letter-spacing: 0.4px;
+  border-radius: $radius-sm;
   text-align: center;
   text-decoration: none;
   display: block;
   margin-top: 20px;
-  font-size: 1rem;
+  font-size: 0.95rem;
   cursor: pointer;
+  box-shadow: 0 8px 18px -8px rgba(85, 25, 139, 0.65);
   transition: all 0.3s ease-in-out 0s;
 }
 .main-button:hover {
-  background-color: $darkBoxShadow2;
-  color: $buttonColor;
-  transition: all 0.3s ease 0s;
+  background-color: $buttonHover;
+  border-color: $buttonHover;
+  color: $textColorDark;
+  box-shadow: 0 12px 24px -8px rgba(85, 25, 139, 0.8);
   transform: translateY(-3px);
 }
 .project-button {

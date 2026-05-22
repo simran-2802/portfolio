@@ -1,23 +1,27 @@
 @import "../../_globalColor";
 
-.experience-card {
+.experience-card,
+.experience-card-dark {
   position: relative;
-  background-color: $lightBackground2;
-  box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
-  border-radius: 10px;
+  border-radius: $radius-md;
   border: 1px solid $lightBorder1;
+  box-shadow: $shadow-md;
+  overflow: hidden;
+  transition: transform $transition-base, box-shadow $transition-base;
+}
+
+.experience-card {
+  background-color: $lightBackground2;
 }
 
 .experience-card-dark {
-  position: relative;
   background-color: $darkBackground;
-  box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
-  border-radius: 10px;
-  border: 1px solid $lightBorder1;
 }
 
-.experience-card:hover {
-  box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
+.experience-card:hover,
+.experience-card-dark:hover {
+  transform: translateY(-6px);
+  box-shadow: $shadow-lg;
 }
 
 .experience-banner {
@@ -25,7 +29,7 @@
   background-repeat: no-repeat;
   background-size: 150%;
   background: $experienceCardBannerLG;
-  border-radius: 10px 10px 0px 0px;
+  border-radius: $radius-md $radius-md 0px 0px;
   -webkit-filter: blur(0px);
   -moz-filter: blur(0px);
   -o-filter: blur(0px);
@@ -49,7 +53,7 @@
   top: 0;
   left: 0;
   width: 100%;
-  border-radius: 10px 10px 0px 0px;
+  border-radius: $radius-md $radius-md 0px 0px;
 }
 
 .experience-div-company {
