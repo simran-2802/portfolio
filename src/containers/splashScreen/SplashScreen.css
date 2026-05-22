@@ -4,20 +4,38 @@
   justify-content: center;
   align-items: center;
   min-height: 100vh;
+  padding: 2rem 1.25rem;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .splash-animation-container {
-  height: 50vh;
+  /* Animation is a 256x256 square — keep it square and never wider
+     than the viewport so it doesn't overflow on small screens. */
+  width: min(48vh, 72vw);
+  height: min(48vh, 72vw);
+  max-width: 400px;
+  max-height: 400px;
 }
 
 .splash-title-container {
-  font-size: 2.5rem;
+  font-size: clamp(1.5rem, 7vw, 2.5rem);
   text-decoration: none;
+  text-align: center;
+  margin-top: 1rem;
+  line-height: 1.2;
 }
+
 .splash-title {
   font-family: "Agustina Regular", cursive;
   font-weight: bold;
   font-variant-ligatures: no-common-ligatures;
   -webkit-font-variant-ligatures: no-common-ligatures;
-  padding: 0 20px;
+  padding: 0 0.5rem;
+}
+
+/* Keep the < /> brackets grey even though the Header (which also
+   defines .grey-color) isn't mounted during the splash screen. */
+.grey-color {
+  color: #868e96;
 }

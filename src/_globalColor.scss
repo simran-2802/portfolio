@@ -77,6 +77,20 @@ $appHeaderBG: #282c34;
 $skillsColor: #645beb;
 $appLink: #09d3ac;
 
+// ===== Design tokens =====
+// Border radius scale
+$radius-sm: 8px;
+$radius-md: 14px;
+$radius-lg: 22px;
+
+// Soft, layered shadows for light surfaces
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+$shadow-md: 0 12px 30px -14px rgba(0, 0, 0, 0.25);
+$shadow-lg: 0 22px 42px -16px rgba(0, 0, 0, 0.32);
+
+// Standard transition
+$transition-base: 0.3s ease;
+
 // social media icons
 $faceBook: #3b5998;
 $linkedin: #0e76a8;
