@@ -23,7 +23,7 @@ const greeting = {
   username: "Simran Yadav",
   title: "Hi all, I'm Simran",
   subTitle: emoji(
-    "I am a Software & Product Engineer with 5+ years of experience building scalable digital products. From developing real-time React Native applications with offline-first architectures in JavaScript, to engineering high-throughput backend services and analytics pipelines using Python, Node.js, and Django."
+    "I am a Software & Product Engineer with 5+ years of experience building scalable digital products. From developing real-time React Native applications with offline-first architectures in JavaScript, to engineering high-performance mobile applications using Android and Flutter."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1FRnCLflgsuh9faGUBrAxeb7YGFYBQv2C/view?usp=sharing", // Set to empty to hide the button
