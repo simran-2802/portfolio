@@ -20,13 +20,13 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Anurag Sharma",
-  title: "Hi all, I'm Anurag",
+  username: "Simran Yadav",
+  title: "Hi all, I'm Simran",
   subTitle: emoji(
-    "I am a Software & Product Engineer with 4+ years of experience building scalable digital products. From developing real-time React Native applications with offline-first architectures in JavaScript, to engineering high-throughput backend services and analytics pipelines using Python, Node.js, and Django."
+    "I am a Software & Product Engineer with 5+ years of experience building scalable digital products. From developing real-time React Native applications with offline-first architectures in JavaScript, to engineering high-throughput backend services and analytics pipelines using Python, Node.js, and Django."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/14_lIBXmvQVOE59h9oWkAFe_mpo1sDG9W/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1FRnCLflgsuh9faGUBrAxeb7YGFYBQv2C/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -34,8 +34,8 @@ const greeting = {
 
 const socialMediaLinks = {
   // github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/anurag-sharma-1ab634187/",
-  gmail: "anurag200047@gmail.com",
+  linkedin: "https://www.linkedin.com/in/simran-yadav-9480a9180/",
+  gmail: "simranyad721@gmail.com",
   // gitlab: "https://gitlab.com/saadpasta",
   // facebook: "https://www.facebook.com/saad.pasta7",
   // medium: "https://medium.com/@saadpasta",
@@ -67,6 +67,15 @@ https://fontawesome.com/icons?d=gallery */
     {
       skillName: "html-5",
       fontAwesomeClassname: "fab fa-html5"
+    },
+     {
+      skillName: "android",
+      fontAwesomeClassname: "fab fa-android"
+    },
+    {
+      skillName: "flutter",
+      fontAwesomeClassname: "fas fa-mobile-alt"
+      
     },
     {
       skillName: "css3",
@@ -126,24 +135,23 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Dr. APJ Abdul Kalam Technical University",
-      logo: require("./assets/images/images.png"),
-      subHeader: "B.Tech in Computer Science",
-      duration: "2018 - 2022 -   80%",
-      desc: "Participated in SMART INDIA HACKATHON."
+      schoolName: "Subharti University",
+      logo: require("./assets/images/subh.jpeg"),
+      subHeader: "Bachelor of Computer Application",
+      duration: "2019 - 2021 ",
+      // desc: "Participated in SMART INDIA HACKATHON."
       // descBullets: [
       //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
       //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
       // ]
+    },
+    {
+      schoolName: "BTE ,Lucknow",
+      logo: require("./assets/images/bte.jpeg"),
+      subHeader: "Polytechnic Diploma in Computer Science",
+      duration: "2015 - 2018",
+      // desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
     }
-    // {
-    //   schoolName: "Stanford University",
-    //   logo: require("./assets/images/stanfordLogo.png"),
-    //   subHeader: "Bachelor of Science in Computer Science",
-    //   duration: "September 2013 - April 2017",
-    //   desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-    //   descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
-    // }
   ]
 };
 
@@ -158,15 +166,15 @@ const techStack = {
     },
     {
       Stack: "Product", //Insert stack or technology you have experience in
-      progressPercentage: "80%" //Insert relative proficiency in percentage
+      progressPercentage: "90%" //Insert relative proficiency in percentage
     },
     {
       Stack: "Backend",
-      progressPercentage: "50%"
+      progressPercentage: "60%"
     },
     {
       Stack: "Programming",
-      progressPercentage: "60%"
+      progressPercentage: "70%"
     },
     {
       Stack: "Deployment CI/CD",
@@ -182,36 +190,30 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
-      company: "Doxper: A meddo health brand",
-      companylogo: require("./assets/images/doxper.png"),
-      date: "Feb 2025 – Present",
-      desc: "AI-powered Doctor Application that digitizes prescriptions instantly, bridging complex AI processing with intuitive clinical UI."
+      role: "Software Engineer L2",
+      company: "RNF Technologies",
+      companylogo: require("./assets/images/rnf.jpeg"),
+      date: "March 2023 – October 2025",
+      desc: "Multiple production-grade cross-platform mobile applications, aligning engineering sprints with product and UI/UX design roadmaps."
       // descBullets: [
       //   "smart digital pens, optimizing handwriting capture workflows and data syncing to ensure zero-latency EMR generation."
       // ]
     },
     {
       role: "Software Engineer L1",
-      company: "RNF Technologies",
-      companylogo: require("./assets/images/rnf.jpeg"),
-      date: "Aug 2024 – Feb 2025",
-      desc: "Multiple production-grade cross-platform mobile applications, aligning engineering sprints with product and UI/UX design roadmaps."
-    },
-    {
-      role: "Front-End Developer",
-      company: "Eleve Media Private Limited",
-      companylogo: require("./assets/images/eleve.png"),
-      date: "May 2023 – August 2024",
-      desc: "Highly scalable SaaS platform for influencer marketing CreatorTag in React Native, utilizing Next.js with dynamic Server-Side Rendering (SSR) to boost SEO and performance."
+      company: "Vinove Software & Services,",
+      companylogo: require("./assets/images/viino.png"),
+      date: "March 2022 – March 2023",
+      desc: "Translating wireframes into functional code and ensuring seamless integration with complex backend REST APIs.."
     },
     {
       role: "Associate Software Engineer",
-      company: "Vinove Software & Services,",
-      companylogo: require("./assets/images/viino.png"),
-      date: "Jan 2022 – Jan 2023",
-      desc: "Translating wireframes into functional code and ensuring seamless integration with complex backend REST APIs.."
-    }
+      company: "Singsys Software Services",
+      companylogo: require("./assets/images/sing.jpeg"),
+      date: "Feb 2019 – Oct 2021",
+      desc: "Worked on Multiple Projects for diffrent clients."
+    },
+    
   ]
 };
 
@@ -230,10 +232,10 @@ const bigProjects = {
   subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
     {
-      image: require("./assets/images/doxper.png"),
-      projectName: "Doxper 2.0",
+      image: require("./assets/images/grati.webp"),
+      projectName: "Grati Community",
       projectDesc:
-        "AI-powered EMR digitization enabling instant prescription capturing via real-time Bluetooth smart pen integration.",
+        "Grati empowers individuals, businesses, and nonprofits to be recognized for their everyday efforts in making life better for others. We shine a light on those who uphold our standard of living and provide comforts so common, they often go unnoticed.",
       // footerLink: [
       //   {
       //     name: "Visit Website",
@@ -249,46 +251,54 @@ const bigProjects = {
       //   }
       // ]
       footerLink: [
+         {
+          name: "Visit Website",
+          url: "https://grati.community"
+        },
+        { 
+
+          name:"App Store",
+          url:'https://apps.apple.com/in/app/grati-community/id6464380120'
+        },
         {
-          name: "Watch Demo Video",
-          url: "https://drive.google.com/drive/folders/1gcpdpZxMlMYN6kuYAC8vRjsWc7j1S8s8?usp=sharing"
+          name: "Play Store",
+          url: "https://play.google.com/store/apps/details?id=com.de.grati&hl=en"
         }, // Best alternative
-        {name: "In Progress (Active Dev)", url: ""} // Renders a clean status badge with no click event needed
       ]
     },
     {
-      image: require("./assets/images/creatortag.png"),
-      projectName: "CreatorTag",
+      image: require("./assets/images/next.png"),
+      projectName: "NextGen Living",
       projectDesc:
-        "Scalable influencer marketing engine featuring advanced analytics dashboards and automated Instagram DM workflows.",
+        "Elevate your living space to new heights with our cutting-edge cleaning app, NextGen Living! Effortlessly revolutionize your cleaning routine with a few taps, bringing cleanliness and order to your fingertips.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://creatortag.com"
+          url: "https://www.nextgenliving.us"
         },
         {
           name: "Play Store",
-          url: "https://play.google.com/store/apps/details?id=com.creatortag.app&hl=en"
+          url: "https://play.google.com/store/apps/details?id=com.nextgencleaningclient"
         },
-        {
-          name: "App Store",
-          url: "https://apps.apple.com/in/app/creatortag/id6447237628"
-        }
+        // {
+        //   name: "App Store",
+        //   url: "https://apps.apple.com/in/app/creatortag/id6447237628"
+        // }
       ]
     },
     {
-      image: require("./assets/images/better.png"),
-      projectName: "Better Dating",
+      image: require("./assets/images/hart.webp"),
+      projectName: "Hospice Criteria",
       projectDesc:
-        "A high-engagement, subscription-based ecosystem built around psychological behavioral pairing and real-time messaging.",
+        "Introducing HART, the Hospice Assessment and Recertification Tool, a user-friendly solution designed by a board-certified hospice medical director. HART simplifies the process of accessing the Medicare Hospice Criteria, eliminating the guesswork from your referrals.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://yourproject.com"
+          url: "https://www.harthospice.com"
         },
         {
           name: "Play Store",
-          url: "https://play.google.com/store/apps/details?id=com.bdating&hl=en_IN"
+          url: "https://play.google.com/store/apps/details?id=com.dr.hart&pcampaignid=web_share"
         },
         {
           name: "App Store",
@@ -449,8 +459,8 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+91-9899742266",
-  email_address: "anurag200047@gmail.com"
+  number: "+91-7985333016",
+  email_address: "simranyad721@gmail.com"
 };
 
 // Twitter Section
